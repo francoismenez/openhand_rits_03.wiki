@@ -4,9 +4,6 @@ This page provides related files to make a robotic hand in the following picture
 
 ![](https://github.com/francoismenez/openhand_rits_03/blob/master/hand5F01_face.jpg)
 
-### Motion in Youtube
-[Quick link to our youtube](https://youtu.be/OAiBOrJUDmI)
-
 ### Features
 * Five fingers are driven by six actuators.
 * Each finger has three joints.

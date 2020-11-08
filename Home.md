@@ -2,7 +2,7 @@
 
 This page provides related files to make a robotic hand in the following picture.
 
-![](https://github.com/francoismenez/openhand_rits_02/blob/master/RMF03M01i_gripper.jpg)
+![](https://github.com/francoismenez/openhand_rits_03/blob/master/hand5F01_face.jpg)
 
 ### Motion in Youtube
 [Quick link to our youtube](https://youtu.be/OAiBOrJUDmI)
@@ -15,11 +15,11 @@ This page provides related files to make a robotic hand in the following picture
 
 
 ### Manual to assemble the hand
-[KA-F05M01_Assembly_Raw.pdf](https://github.com/francoismenez/openhand_rits_02/blob/master/RM-F03M01_Assembly_RawCS5.pdf)
+[KA-F05M01_Assembly_Raw.pdf](https://github.com/francoismenez/openhand_rits_03/blob/master/KA-F05M01_Assembly_Raw.pdf)
 
 ### Parts List
-[PartsList-PramoHand-3FNC1.pdf](https://github.com/francoismenez/openhand_rits_02/blob/master/PartsList-PramoHand-RM-F03M01.pdf)
+[PartsList-PramoHand-3FNC1.pdf](https://github.com/francoismenez//openhand_rits_03/blob/master/PartsList-PramoHand-3FNC1.pdf)
 
 ### STL files
-[In /STLfiles](https://github.com/francoismenez/openhand_rits_02/blob/master/STLfiles)
+[In /STLfiles](https://github.com/francoismenez/openhand_rits_03/blob/master/STLfiles)
 The STL files were optimally designed to print the parts with Afinia 480. Parts printed by other 3D printers might not nicely be assembled.   

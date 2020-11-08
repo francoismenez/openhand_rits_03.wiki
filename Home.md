@@ -15,7 +15,7 @@ This page provides related files to make a robotic hand in the following picture
 [KA-F05M01_Assembly_Raw.pdf](https://github.com/francoismenez/openhand_rits_03/blob/master/KA-F05M01_Assembly_Raw.pdf)
 
 ### Parts List
-[PartsList-PramoHand-3FNC1.pdf](https://github.com/francoismenez//openhand_rits_03/blob/master/PartsList-PramoHand-3FNC1.pdf)
+[PartsList-PramoHand-3FNC1.pdf](https://github.com/francoismenez/openhand_rits_03/blob/master/PartsList-PramoHand-3FNC.pdf)
 
 ### STL files
 [In /STLfiles](https://github.com/francoismenez/openhand_rits_03/blob/master/STLfiles)
